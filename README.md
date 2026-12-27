@@ -1,5 +1,7 @@
 # Optimisation du placement des blocs HDFS
 
+[![tests](https://github.com/souhail-elbettachi/hdfs-placement-optimization/actions/workflows/tests.yml/badge.svg)](https://github.com/souhail-elbettachi/hdfs-placement-optimization/actions/workflows/tests.yml)
+
 Répartition des blocs d'un cluster Hadoop par un algorithme génétique (AG) et par une méthode
 inspirée de l'essaim particulaire (PSO), comparés à HDFS par défaut et à HDFS Balancer.
 
@@ -39,6 +41,8 @@ l'indice de Jain (1 = charge parfaitement répartie).
 PSO équilibre mieux la charge ; l'AG respecte mieux les capacités, mais il est plus lent (167 s
 contre 10 s sur la machine de test). **Aucune des deux méthodes n'atteint ici un placement sans
 dépassement.**
+
+![DataNodes du cluster Hadoop utilisé pour les mesures](captures/DataNodes.jpeg)
 
 ## Utilisation
 
