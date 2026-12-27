@@ -6,6 +6,9 @@ inspirée de l'essaim particulaire (PSO), comparés à HDFS par défaut et à HD
 > **Ma version** du projet réalisé en équipe avec Ali Nouar et Mohamed Bakkouri.
 > Dépôt d'origine : [Ali9104/hadoop_HDFS_metaheuristique](https://github.com/Ali9104/hadoop_HDFS_metaheuristique).
 > L'historique Git conserve les commits de chacun.
+>
+> **Ma partie :** l'algorithme génétique (chromosome, fitness, sélection, croisement, mutation et boucle
+> principale).
 
 ## Méthode
 
